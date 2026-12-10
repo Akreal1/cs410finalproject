@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leasechecker"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["pypdf", "numpy", "rank-bm25", "sentence-transformers", "snowballstemmer"]
+
+[project.optional-dependencies]
+dev = ["pytest", "fpdf2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["eval"]

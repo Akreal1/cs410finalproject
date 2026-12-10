@@ -1,0 +1,18 @@
+{
+  "tune": [
+    "data/leases/generated/g01.txt",
+    "data/leases/generated/g02.txt",
+    "data/leases/generated/g03.txt",
+    "data/leases/generated/g05.txt",
+    "tests/data/leases/s01.pdf",
+    "tests/data/leases/s02.txt"
+  ],
+  "held_out": [
+    "data/leases/generated/g04.txt",
+    "data/leases/generated/g06.txt",
+    "data/leases/generated/g07.txt",
+    "data/leases/generated/g08.txt",
+    "tests/data/leases/s03.pdf",
+    "tests/data/leases/s04.txt"
+  ]
+}

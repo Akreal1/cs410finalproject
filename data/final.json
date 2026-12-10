@@ -1,0 +1,6 @@
+{
+  "variant": "rerank + expansion",
+  "chunker": "clause",
+  "keep_headers": true,
+  "flag_cutoff": -1.2342572212219238
+}

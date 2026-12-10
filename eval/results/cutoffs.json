@@ -1,0 +1,22 @@
+{
+  "bm25": 2.106418124019202,
+  "dense": 0.5983879566192627,
+  "bm25, headers no": 2.106418124019202,
+  "bm25, headers yes": 4.344506166131554,
+  "bm25 + stemming, headers no": 3.822092927142487,
+  "bm25 + stemming, headers yes": 3.559056492974817,
+  "bm25 + stemming + expansion, headers no": 4.288172478444293,
+  "bm25 + stemming + expansion, headers yes": 4.568188764097769,
+  "dense, headers no": 0.5983879566192627,
+  "dense, headers yes": 0.5165829062461853,
+  "dense + expansion, headers no": 0.5625473260879517,
+  "dense + expansion, headers yes": 0.5741502046585083,
+  "hybrid, headers no": 0.03278688524590164,
+  "hybrid, headers yes": 0.03278688524590164,
+  "hybrid + expansion, headers no": 0.03278688524590164,
+  "hybrid + expansion, headers yes": 0.03278688524590164,
+  "rerank, headers no": -0.4431407153606415,
+  "rerank, headers yes": -5.594389915466309,
+  "rerank + expansion, headers no": -2.345371723175049,
+  "rerank + expansion, headers yes": -1.2342572212219238
+}
