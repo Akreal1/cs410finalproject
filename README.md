@@ -94,3 +94,5 @@ pytest
 | `tests/` | unit tests, sample leases and questions |
 | `eval/` | metrics, experiment runner, results |
 | `scripts/` | search comparison and labeling tools |
+
+## AI usage
