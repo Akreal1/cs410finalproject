@@ -248,4 +248,4 @@ pytest
 | `scripts/` | search comparison and labeling tools |
 
 ## AI usage
-I used ai as a pair programmer to help me speed up writing some files as well as debugging. It also generated all of the leases/test data as i was having formatting issues using pdfs initially and it was simpler to generate txts.
+I used ai as a pair programmer to help me speed up implementation as well as debugging + testing. It also generated all of the leases/test data since that was the simplest way to get leases. I also used it to help write the setup instructions
