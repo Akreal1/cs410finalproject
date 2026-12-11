@@ -233,7 +233,7 @@ random sample of existing labels.
 ## Tests
 
 ```bash
-pytest
+python -m pytest
 ```
 
 ## Layout
